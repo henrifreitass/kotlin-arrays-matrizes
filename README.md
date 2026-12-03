@@ -1,7 +1,5 @@
 # 📊 Arrays e Matrizes em Kotlin
 
-Resolução da lista de 10 exercícios práticos sobre estruturas de dados homogêneas unidimensionais (**Arrays**) e bidimensionais (**Matrizes**) em Kotlin, desenvolvida como material complementar de **Desenvolvimento Mobile - Android**[cite: 1, 4].
-
 ## 🧠 Conceitos Abordados
 
 * **Arrays Unidimensionais:** Declaração com `arrayOf` e tipos primitivos otimizados (`IntArray`, `DoubleArray`), mutabilidade de elementos e acesso por índice.
