@@ -1,11 +1,5 @@
 # 📊 Arrays e Matrizes em Kotlin
 
-## 🧠 Conceitos Abordados
-
-* **Arrays Unidimensionais:** Declaração com `arrayOf` e tipos primitivos otimizados (`IntArray`, `DoubleArray`), mutabilidade de elementos e acesso por índice.
-* **Matrizes Bidimensionais:** Construção tabular como array de arrays (`Array<IntArray>`, `Array<DoubleArray>`).
-* **Estruturas de Repetição e Controle:** Uso de `for`, `while`, `.withIndex()`, `step`, laços aninhados e instruções de desvio (`break` e `continue`).
-
 ---
 
 ## 📂 Estrutura do Repositório
