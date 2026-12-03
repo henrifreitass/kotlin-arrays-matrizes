@@ -1,7 +1,5 @@
 # 📊 Arrays e Matrizes em Kotlin
 
----
-
 ## 📂 Estrutura do Repositório
 
 Os códigos estão organizados por exercício, divididos entre manipulação de vetores e matrizes:
